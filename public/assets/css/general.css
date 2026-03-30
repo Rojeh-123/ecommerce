@@ -1,0 +1,18 @@
+.edit-button:hover {
+    padding: 2px;
+    fill: #2268ff;
+    background-color: #85abff;
+    cursor: pointer;
+}
+
+.edit-button,
+.delete-button{
+    transition: all 0.3s ease-in-out;
+}
+
+.delete-button:hover {
+    padding: 2px;
+    fill: #ff2222;
+    background-color: #ff8585;
+    cursor: pointer;
+}
